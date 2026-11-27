@@ -3,7 +3,7 @@ Hey! My name is Asil Rüzgar Uygun and I'm working and owner of the project [@mi
 
 ### My Plugins
 
-iMeetup (will be paid access)
+DuelManager (free)
 
 Iwahu's Knockback Changer (free)
 
