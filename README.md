@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Iwahu</h1>
-  <p><b>Software Developer • Minecraft Plugin & Server Software Creator</b></p>
+  <p><b>Software Developer • Minecraft Developer</b></p>
 
   <p>
     <a href="https://github.com/Iwahuu"><img src="https://img.shields.io/badge/GitHub-Iwahuu-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
@@ -24,9 +24,9 @@ I'm a software developer focused on legacy Minecraft server internals, custom pl
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| **[Milkkit](https://github.com/Iwahuu)** | Custom server software (`CraftMilkkit`) and plugin ecosystem built for legacy Minecraft versions (`< 1.7.10 / 1.8`). | `Java` `Minecraft Internals` |
+| **[Milkkit](https://github.com/Milkkit)** | Custom server software (`CraftMilkkit`) and plugin ecosystem built for legacy Minecraft versions (`< 1.7.10 / 1.8`). | `Java` `Minecraft Internals` |
 | **[KaguraLinux](https://github.com/Hazeyn0644/Iwahuu)** | Lightweight Debian-based Linux distribution featuring a classic 90s desktop aesthetic and custom system utilities. | `Linux` `Python` `Shell` |
-| **[Iwahu's Knockback Changer](https://github.com/Iwahuu)** | Lightweight plugin for fine-tuning and customizing player knockback mechanics. | `Java` `Bukkit API` |
+| **[Iwahu's Knockback Changer](https://github.com/Iwahuu/Iwahu-s-Knockback-Changer)** | Lightweight plugin for fine-tuning and customizing player knockback mechanics. | `Java` `Bukkit API` |
 
 ---
 
